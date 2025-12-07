@@ -1,0 +1,27 @@
+<!DOCTYPE html>   
+<head>    
+<title> proste obliczenia</title>    
+<meta charset="utf-8">   
+</head>  
+<body> 
+<div style="color:red;font-size:50px;"> 
+<script language="JavaScript"> 
+var liczba1=prompt("liczba1=",""); 
+var liczba2=prompt("liczba2=",""); 
+var x1_vas=parseFloat(liczba1); 
+var x2_vas=parseFloat(liczba2); 
+document.write("x1="+x1_vas+"&nbsp&nbsp&nbsp&nbsp&nbsp"+"x2="+x2_vas+"<br>"); 
+var y1_vas=3*Math.pow(x1_vas,6/8);
+document.write("y1="+y1_vas.toFixed(2)+"<br>");
+rad_x1_vas=(x1_vas*Math.PI)/180;
+var
+y2_vas=2*Math.cos(rad_x1_vas)+3*Math.sin(rad_x1_vas);
+document.write("y2="+y2_vas.toFixed(2)+"<br>");
+
+akuku=Math.pow(x1_vas,5)+2*Math.pow(x2_vas,4);
+y3_vas=Math.pow(akuku,1/3)*Math.abs(x1_vas-x2_vas);
+document.write("y3="+y3_vas.toFixed(2)+"<br>");
+</script> 
+</div> 
+</body> 
+</html> 
